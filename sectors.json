@@ -1,14 +1,14 @@
 {
-  "updated": "2026.12.24 00:04 KST",
+  "updated": "2026.12.26 00:00 KST",
   "sectors": {
     "power": {
-      "avg_pct": 0.38,
+      "avg_pct": -0.45,
       "stocks": [
         {
           "name": "효성중공업",
           "ticker": "298040.KS",
-          "price": 2210000,
-          "pct": 0.05,
+          "price": 2196000,
+          "pct": -0.86,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -16,8 +16,8 @@
         {
           "name": "LS ELECTRIC",
           "ticker": "010120.KS",
-          "price": 155700,
-          "pct": 1.3,
+          "price": 156100,
+          "pct": -0.13,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -25,7 +25,7 @@
         {
           "name": "HD현대일렉트릭",
           "ticker": "267260.KS",
-          "price": 550000,
+          "price": 552000,
           "pct": 0.0,
           "pos52": null,
           "w52h": null,
@@ -35,7 +35,7 @@
           "name": "일진전기",
           "ticker": "103590.KS",
           "price": 62400,
-          "pct": 0.16,
+          "pct": -0.79,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -43,13 +43,13 @@
       ]
     },
     "shipbuilding": {
-      "avg_pct": 1.49,
+      "avg_pct": -1.36,
       "stocks": [
         {
           "name": "한화오션",
           "ticker": "042660.KS",
-          "price": 52800,
-          "pct": 1.73,
+          "price": 52200,
+          "pct": -1.51,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -57,8 +57,8 @@
         {
           "name": "HD한국조선해양",
           "ticker": "009540.KS",
-          "price": 273500,
-          "pct": 2.24,
+          "price": 271500,
+          "pct": -0.91,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -66,8 +66,8 @@
         {
           "name": "삼성중공업",
           "ticker": "010140.KS",
-          "price": 16130,
-          "pct": 0.5,
+          "price": 15850,
+          "pct": -1.67,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -75,13 +75,13 @@
       ]
     },
     "defense": {
-      "avg_pct": 2.44,
+      "avg_pct": -1.12,
       "stocks": [
         {
           "name": "한화에어로스페이스",
           "ticker": "012450.KS",
-          "price": 742000,
-          "pct": 2.34,
+          "price": 737000,
+          "pct": -1.07,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -89,8 +89,8 @@
         {
           "name": "LIG넥스원",
           "ticker": "079550.KS",
-          "price": 437000,
-          "pct": 2.58,
+          "price": 430500,
+          "pct": -1.49,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -98,8 +98,8 @@
         {
           "name": "현대로템",
           "ticker": "064350.KS",
-          "price": 72900,
-          "pct": 1.82,
+          "price": 73000,
+          "pct": -0.54,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -107,8 +107,8 @@
         {
           "name": "한국항공우주",
           "ticker": "047810.KS",
-          "price": 109400,
-          "pct": 3.01,
+          "price": 108300,
+          "pct": -1.37,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -116,13 +116,13 @@
       ]
     },
     "semiconductor": {
-      "avg_pct": 0.49,
+      "avg_pct": -0.16,
       "stocks": [
         {
           "name": "SK하이닉스",
           "ticker": "000660.KS",
-          "price": 1177000,
-          "pct": 0.0,
+          "price": 1178000,
+          "pct": -0.08,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -130,8 +130,8 @@
         {
           "name": "삼성전자",
           "ticker": "005930.KS",
-          "price": 180800,
-          "pct": 1.23,
+          "price": 183700,
+          "pct": 1.72,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -139,8 +139,8 @@
         {
           "name": "한미반도체",
           "ticker": "042700.KS",
-          "price": 168200,
-          "pct": 0.24,
+          "price": 165100,
+          "pct": -2.13,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -148,13 +148,13 @@
       ]
     },
     "chemical": {
-      "avg_pct": 0.22,
+      "avg_pct": -0.04,
       "stocks": [
         {
           "name": "LG화학",
           "ticker": "051910.KS",
-          "price": 265000,
-          "pct": -0.56,
+          "price": 262000,
+          "pct": -0.76,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -162,8 +162,8 @@
         {
           "name": "SK이노베이션",
           "ticker": "096770.KS",
-          "price": 93700,
-          "pct": 1.74,
+          "price": 92300,
+          "pct": -1.49,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -171,8 +171,8 @@
         {
           "name": "롯데케미칼",
           "ticker": "011170.KS",
-          "price": 56400,
-          "pct": -0.53,
+          "price": 57800,
+          "pct": 2.12,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -180,13 +180,13 @@
       ]
     },
     "auto": {
-      "avg_pct": 0.42,
+      "avg_pct": 2.64,
       "stocks": [
         {
           "name": "현대차",
           "ticker": "005380.KS",
-          "price": 316500,
-          "pct": 0.32,
+          "price": 326500,
+          "pct": 3.32,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -194,8 +194,8 @@
         {
           "name": "기아",
           "ticker": "000270.KS",
-          "price": 109900,
-          "pct": 2.61,
+          "price": 111500,
+          "pct": 1.0,
           "pos52": null,
           "w52h": null,
           "w52l": null
@@ -203,8 +203,8 @@
         {
           "name": "현대모비스",
           "ticker": "012330.KS",
-          "price": 444500,
-          "pct": -1.66,
+          "price": 460500,
+          "pct": 3.6,
           "pos52": null,
           "w52h": null,
           "w52l": null
