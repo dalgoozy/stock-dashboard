@@ -1,59 +1,59 @@
 {
-  "updated": "2026.12.02 01:43 KST",
-  "report_year": "2025",
+  "updated": "2027.01.01 16:43 KST",
+  "report_year": "2026",
   "stocks": {
     "000660": {
-      "eps": 62044.0,
-      "eps_prev": 28732.0,
-      "eps_growth": 115.9,
+      "eps": null,
+      "eps_prev": 62044.0,
+      "eps_growth": null,
       "bps": null,
       "roe": null,
       "dps": null
     },
     "005930": {
-      "eps": 6605.0,
-      "eps_prev": 4950.0,
-      "eps_growth": 33.4,
+      "eps": 11462.0,
+      "eps_prev": 6605.0,
+      "eps_growth": 73.5,
       "bps": null,
       "roe": null,
       "dps": null
     },
     "005380": {
-      "eps": 37851.0,
-      "eps_prev": 47369.0,
-      "eps_growth": -20.1,
+      "eps": 6517.0,
+      "eps_prev": 37851.0,
+      "eps_growth": -82.8,
       "bps": null,
       "roe": null,
       "dps": null
     },
     "010120": {
       "eps": null,
-      "eps_prev": 8078.0,
+      "eps_prev": null,
       "eps_growth": null,
       "bps": null,
       "roe": null,
       "dps": null
     },
     "042660": {
-      "eps": 4007.0,
-      "eps_prev": 1648.0,
-      "eps_growth": 143.1,
+      "eps": 455.0,
+      "eps_prev": 4007.0,
+      "eps_growth": -88.6,
       "bps": null,
       "roe": null,
       "dps": null
     },
     "189300": {
-      "eps": 724.0,
-      "eps_prev": -288.0,
-      "eps_growth": null,
+      "eps": -2387.0,
+      "eps_prev": 724.0,
+      "eps_growth": -429.7,
       "bps": null,
       "roe": null,
       "dps": null
     },
     "298040": {
-      "eps": 55832.0,
-      "eps_prev": 23909.0,
-      "eps_growth": 133.5,
+      "eps": 23584.0,
+      "eps_prev": 55832.0,
+      "eps_growth": -57.8,
       "bps": null,
       "roe": null,
       "dps": null
